@@ -1,0 +1,9 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Prioris Icon 200px - Standard -->
+  <rect x="0" y="0" width="200" height="200" rx="40" fill="#011F26"/>
+  <!-- Bars scaled proportionally (30px margin) -->
+  <rect x="30" y="30" width="140" height="26.67" rx="13.33" fill="#025E73"/>
+  <rect x="30" y="67.78" width="140" height="26.67" rx="13.33" fill="#4E926E"/>
+  <rect x="30" y="105.55" width="140" height="26.67" rx="13.33" fill="#96C960"/>
+  <rect x="30" y="143.33" width="105" height="26.67" rx="13.33" fill="#FACA06"/>
+</svg>

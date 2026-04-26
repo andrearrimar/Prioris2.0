@@ -1,0 +1,13 @@
+<svg width="900" height="150" viewBox="0 0 900 150" xmlns="http://www.w3.org/2000/svg">
+  <!-- Prioris Horizontal Logo - Light Background -->
+  <!-- Icon with midnight blue background -->
+  <rect x="0" y="10" width="120" height="120" rx="24" fill="#011F26"/>
+  <!-- Bars with 18px margin -->
+  <rect x="18" y="28" width="84" height="16" rx="8" fill="#025E73"/>
+  <rect x="18" y="50.67" width="84" height="16" rx="8" fill="#4E926E"/>
+  <rect x="18" y="73.33" width="84" height="16" rx="8" fill="#96C960"/>
+  <rect x="18" y="96" width="63" height="16" rx="8" fill="#FACA06"/>
+  
+  <!-- Wordmark -->
+  <text x="155" y="130" font-family="Montserrat, Arial, sans-serif" font-size="170" font-weight="bold" fill="#011F26" letter-spacing="-5">PRIORIS</text>
+</svg>

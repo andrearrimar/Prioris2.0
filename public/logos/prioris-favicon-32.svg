@@ -1,0 +1,9 @@
+<svg width="32" height="32" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Prioris Favicon 32px -->
+  <rect x="0" y="0" width="120" height="120" rx="24" fill="#011F26"/>
+  <!-- Bars with 18px margin -->
+  <rect x="18" y="18" width="84" height="16" rx="8" fill="#025E73"/>
+  <rect x="18" y="40.67" width="84" height="16" rx="8" fill="#4E926E"/>
+  <rect x="18" y="63.33" width="84" height="16" rx="8" fill="#96C960"/>
+  <rect x="18" y="86" width="63" height="16" rx="8" fill="#FACA06"/>
+</svg>

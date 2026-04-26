@@ -12,6 +12,8 @@
 
 # testing
 /coverage
+/test-results
+/playwright-report
 
 # next.js
 /.next/
@@ -39,3 +41,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# IDE-specific (Trae, Cursor, etc.)
+.trae/
+.cursor/
+
+# Claude Code settings (contains auth tokens)
+.claude/settings.json
